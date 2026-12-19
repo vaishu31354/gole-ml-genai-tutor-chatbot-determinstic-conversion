@@ -1,0 +1,27 @@
+{
+  "name": "gole-ml-genai-tutor-chatbot-determinstic-conversion",
+  "version": "1.0.0",
+  "description": "Gole Tutor Chatbot with Deterministic Conversion Tool",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaishu31354/gole-ml-genai-tutor-chatbot-determinstic-conversion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vaishu31354/gole-ml-genai-tutor-chatbot-determinstic-conversion/issues"
+  },
+  "homepage": "https://github.com/vaishu31354/gole-ml-genai-tutor-chatbot-determinstic-conversion#readme",
+  "dependencies": {
+    "@gole-number-system/gole-core": "^1.0.0"
+  }
+}
